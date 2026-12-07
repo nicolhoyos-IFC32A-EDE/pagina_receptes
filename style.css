@@ -216,14 +216,10 @@ align-items: center;
   margin-top: 30px;
   margin-left: 120px;
 }
-/*
+
 @media (max-width: 768px) {
 
-  header {
-    padding: 20px;
-    min-height: 200px;
+  hero {
+   flex-direction: column;
+   text-align: center;
   }
-
-  h1, .subti, .subtidos, .boton {
-    left: 0;
-} */
