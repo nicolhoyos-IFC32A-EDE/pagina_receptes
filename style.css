@@ -156,7 +156,7 @@ h1 {
 }
 .primerdiv{
 	background-color:#E9967A;
-  width: 1000px;
+  width: 100px;
   height: 100px;
   border-radius: 20px;
 
@@ -165,10 +165,9 @@ h1 {
 background-color:#E9967A;
 padding: 30px;
 border-radius: 25px;
-width: 800px;
-height: 70px;
-margin-left: 250px;
-justify-items: left;
+width:1250px;
+height:120px;
+margin-left: 120px;
 display:flex;
 justify-content: space-between;
 align-items: center;
@@ -177,19 +176,22 @@ align-items: center;
 
 .never{
 	font-family:Arial, Verdana, sans-serif;
-	font-size: 18px;
+	font-size: 25px;
 	margin:0 0 5px 0;
-	
+	margin-left: 90px;
+	justify-content: left;
 }
 .join{
 	font-family:Arial, Verdana, sans-serif;
-	font-size: 12px;
+	font-size: 18px;
 	max-width: 340px;
+	margin-left: 90px;
+  justify-content: left;
 
 }
 .formulario{
 	font-family:Arial, Verdana, sans-serif;
-	font-size: 12px;
+	font-size: 13px;
 	display:Flex;
 	align-items: center;
 	border: 1px solid  rgba(255, 255, 255, 0.6);
